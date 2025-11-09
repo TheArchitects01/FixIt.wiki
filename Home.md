@@ -23,3 +23,18 @@ Nawyaz: Writing stuff panel tests with results.
 Nazia: Writing student panel tests with results.
 
 Sifat: Writing admin panel tests with results.
+
+
+---
+
+### 09 November
+
+Shanto: Reviewed all the test cases & made comments to improve further.
+
+Tanjil: Submitted authentication tests & continued with actual testing.
+
+Nawyaz: Submitted stuff panel tests & continued with actual testing.
+
+Nazia: Submitted student panel tests & continued with actual testing.
+
+Sifat: Submitted admin panel tests & continued with actual testing.
